@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forma — стоматология в центре Москвы</title>
+<meta name="theme-color" content="#eaf6ff">
+<meta name="description" content="Демонстрационный сайт стоматологии Forma. Лечение зубов, эстетическая стоматология, имплантация и ортодонтия.">
+<link rel="icon" href="logo.svg">
+<link rel="preload" href="manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="tooth.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="team.css">
+<script src="app.js" defer></script>
+<script src="team.js" defer></script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="diag" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M4 3c-3 1-1 9 5 14s11 6 12 3l.6-3q.2-1-.8-1.5l-4-1.6q-1-.4-1.8.5l-1.5 1.4a15 15 0 0 1-5.3-5.3L10 8.7q.5-.6 0-1.6L8.4 3.2q-.3-1-1.4-.8Z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 5a2 2 0 0 1 3-1.7l12 7a2 2 0 0 1 0 3.4l-12 7A2 2 0 0 1 6 19Z"/></symbol>
+<symbol id="star" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M0 20C16 18 18 16 20 0c2 16 4 18 20 20-16 2-18 4-20 20C18 24 16 22 0 20"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#home" aria-label="Forma — главная"><img src="logo.svg" alt="">forma</a>
+<nav id="menu">
+<div class="servicesMenu"><button id="servicesBtn" aria-expanded="false" aria-controls="dropdown">Услуги и цены <svg class="icon" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><div id="dropdown" hidden></div></div>
+<a href="#doctors">Врачи</a><a href="#about">О клинике</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+</nav>
+<div class="actions">
+<a href="tel:+74950000000" class="tel" aria-label="Позвонить в клинику"><svg class="icon"><use href="#phone"/></svg><span>+7 495 000-00-00</span></a>
+<button class="btn small" data-book>Записаться <svg class="icon"><use href="#diag"/></svg></button>
+<button id="burger" aria-controls="menu" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+</div>
+</div></header>
+<main>
+<section id="home" class="hero" aria-label="Стоматология Forma">
+<div class="wrap stage">
+<div class="copy">
+<div class="location"><i></i>Стоматология в центре Москвы</div>
+<div aria-live="polite" id="intro">
+<h1>Искусство<br><span>улыбаться</span></h1>
+<p>Бережное лечение, эстетика и имплантация<br class="wide"> зубов для всей семьи в клинике Forma.</p>
+</div>
+<div class="ctas">
+<button class="btn" id="mainBooking">Записаться на приём <svg class="icon"><use href="#diag"/></svg></button>
+<button class="play" data-tour><span><svg class="icon"><use href="#play"/></svg></span>О клинике</button>
+</div>
+</div>
+<div class="scene">
+<div class="art">
+<img class="shown" src="tooth.webp" alt="Жемчужный зуб с сияющей синей лентой" fetchpriority="high">
+<img src="implant.webp" alt="Зубной имплант">
+<img src="aligner.webp" alt="Прозрачный элайнер">
+</div>
+</div>
+<div class="controls">
+<button class="circle prev" id="prev" aria-label="Предыдущий слайд"><svg class="icon"><use href="#arr"/></svg></button>
+<button class="circle" id="next" aria-label="Следующий слайд"><svg class="icon"><use href="#arr"/></svg></button>
+<span id="number">01</span><div class="line"><i></i></div><span>03</span>
+</div>
+<a class="rating" href="#reviews">
+<svg width="40" height="46" viewBox="0 0 38 44" fill="none"><path fill="#ff3838" d="M19 1A17 17 0 0 0 6 29l11 12q2 2 4 0l11-12A17 17 0 0 0 19 1"/><circle cx="19" cy="18" r="7" fill="white"/></svg>
+<div><div class="score">5.0 <span>★★★★★</span></div>Яндекс Карты</div>
+</a>
+</div>
+</section>
+<section class="services" id="services">
+<div class="wrap">
+<div class="sectionHead"><h2>Услуги и цены</h2><button class="more" id="all">Все услуги <svg class="icon"><use href="#diag"/></svg></button></div>
+<div class="cards"></div>
+</div>
+</section>
+<section id="doctors" class="wrap"></section>
+<section id="about">
+<div class="wrap aboutGrid">
+<div class="details"><h2>Внутри Forma</h2>
+<p>Сначала знакомимся и слушаем, потом вместе смотрим снимки и обсуждаем варианты лечения.</p>
+<p>На экране рядом с креслом вы увидите то же, что и врач под микроскопом.</p>
+<button class="btn" data-tour>Прогулка по клинике <svg class="icon"><use href="#play"/></svg></button></div>
+<button class="interior" data-tour aria-label="Открыть фотографии клиники"><img src="room.webp" alt="Кабинет врача в клинике Forma" loading="lazy"><span class="circle"><svg class="icon"><use href="#diag"/></svg></span></button>
+</div>
+</section>
+<section id="reviews" class="wrap block">
+<div class="sectionHead"><h2>Отзывы пациентов</h2><div class="revControls"><button class="circle prev" aria-label="Предыдущий отзыв"><svg class="icon"><use href="#arr"/></svg></button><button class="circle" aria-label="Следующий отзыв"><svg class="icon"><use href="#arr"/></svg></button></div></div>
+<div class="reviews"></div>
+</section>
+<section id="contacts">
+<div class="wrap contactGrid"><div><h2>Ждём вас в Forma</h2>
+<p>Москва, Цветной бульвар, 15<br>Ежедневно с 9:00 до 21:00</p>
+<button class="btn" data-book>Записаться на приём <svg class="icon"><use href="#diag"/></svg></button></div>
+<div class="address"><a href="tel:+74950000000">+7 495 000-00-00</a>
+<a href="https://yandex.ru/maps/?text=Москва%2C%20Цветной%20бульвар%2C%2015" target="_blank" rel="noopener">Показать на карте <svg class="icon"><use href="#diag"/></svg></a>
+</div></div>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#home"><img src="logo.svg" alt="">forma</a><p>Демонстрационный сайт. Врачи, контакты, отзывы и цены вымышлены.<br>Имеются противопоказания. Необходима консультация специалиста.</p><a class="circle up" href="#home" aria-label="Наверх"><svg class="icon"><use href="#arr"/></svg></a></footer>
+<dialog id="modal" aria-labelledby="modalHeading"><div class="pane"><button class="circle dismiss" aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button><div id="content"></div></div></dialog>
+</body></html>
